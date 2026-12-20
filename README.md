@@ -10,13 +10,15 @@
 
 ---
 
-### At the intersection of ideas and execution
+## About
 
 I'm an entrepreneur and builder interested in how technology can solve meaningful problems. I enjoy connecting disciplines, understanding systems from first principles, and turning ideas into useful products.
 
 <img src="./assets/focus.svg" width="100%" alt="Artificial intelligence: intelligent systems. Engineering: systems and architecture. Entrepreneurship: ideas into products." />
 
-### Daily discovery
+**Artificial intelligence · Engineering · Entrepreneurship**
+
+## Daily discovery
 
 A small automated window into technology and research, sourced from my public Daily Radar. Entries are discoveries, not endorsements.
 
@@ -30,11 +32,11 @@ A small automated window into technology and research, sourced from my public Da
 
 <!-- radar:end -->
 
-### Build pulse
+## Build pulse
 
 <img src="./assets/pulse.svg" width="100%" alt="Observed public push events over the past 90 days; limited event history, not a complete contribution calendar." />
 
-### Beyond the profile
+## Explore further
 
 Explore my [personal website](https://mertgedik35.github.io/) — a space for technology discovery, research and interactive developer tools.
 

@@ -21,6 +21,6 @@ jobs:
               assert Path(path).is_file(), path
           assert "radar:start" not in readme and "radar:end" not in readme
           assert "activity:start" not in readme
-          PY
           assert 'Think simply. Question deeply. Build boldly.' in readme
           assert 'pulse.svg' not in readme
+          PY

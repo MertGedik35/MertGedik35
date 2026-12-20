@@ -14,9 +14,7 @@
 
 I'm an entrepreneur and builder interested in how technology can solve meaningful problems. I enjoy connecting disciplines, understanding systems from first principles, and turning ideas into useful products.
 
-| Artificial intelligence | Engineering | Entrepreneurship |
-| :--- | :--- | :--- |
-| Intelligent systems and human–AI collaboration | Systems thinking and practical problem-solving | Product discovery and global innovation |
+<img src="./assets/focus.svg" width="100%" alt="Artificial intelligence: intelligent systems. Engineering: systems and architecture. Entrepreneurship: ideas into products." />
 
 ### Daily discovery
 

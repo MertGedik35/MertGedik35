@@ -1,27 +1,29 @@
-# Hey, I'm Mert.
+# Mert Gedik
 
-I'm an entrepreneur with a curiosity for technology, engineering, and how ideas become useful products.
+**Entrepreneur, builder, and lifelong learner.**
 
-I explore AI agents, software systems, and open source. I'm particularly interested in making complex tools and knowledge easier to discover and use.
+I'm interested in how ideas become products, how technology transforms industries, and how small teams can solve meaningful problems.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mert-gedik-240718145/)
+I approach technology through engineering and entrepreneurship. I like questioning assumptions, understanding systems from first principles, and making useful knowledge more accessible.
 
-## Selected open-source projects
+[LinkedIn](https://www.linkedin.com/in/mert-gedik-240718145/) · [Open-source work](https://github.com/MertGedik35?tab=repositories)
 
-**[awesome-agent-skills](https://github.com/MertGedik35/awesome-agent-skills)**
+## What I'm exploring
 
-A platform-independent directory of Agent Skills for humans and AI agents.
+- **Artificial intelligence** — agents, intelligent automation, and human–AI collaboration.
+- **Engineering** — complex systems, architecture, and practical problem-solving.
+- **Entrepreneurship** — product discovery, innovation, and building for a global audience.
+- **Open source** — developer ecosystems, accessible knowledge, and community collaboration.
 
-[![Stars](https://img.shields.io/github/stars/MertGedik35/awesome-agent-skills?style=flat-square)](https://github.com/MertGedik35/awesome-agent-skills/stargazers) [![Forks](https://img.shields.io/github/forks/MertGedik35/awesome-agent-skills?style=flat-square)](https://github.com/MertGedik35/awesome-agent-skills/forks)
+## Open source
 
-**[awesome-python-ecosystem](https://github.com/MertGedik35/awesome-python-ecosystem)**
+I maintain two public discovery projects to help people spend less time searching for tools and more time building with them.
 
-A curated guide to the Python ecosystem, from established libraries to emerging tools.
+- [**Awesome Agent Skills**](https://github.com/MertGedik35/awesome-agent-skills) — discovering reusable capabilities for AI agents.
+- [**Awesome Python Ecosystem**](https://github.com/MertGedik35/awesome-python-ecosystem) — navigating the Python library ecosystem.
 
-[![Stars](https://img.shields.io/github/stars/MertGedik35/awesome-python-ecosystem?style=flat-square)](https://github.com/MertGedik35/awesome-python-ecosystem/stargazers) [![Forks](https://img.shields.io/github/forks/MertGedik35/awesome-python-ecosystem?style=flat-square)](https://github.com/MertGedik35/awesome-python-ecosystem/forks)
+Suggestions, contributions, and thoughtful discussions are welcome.
 
-## Currently exploring
+## Let's connect
 
-AI agents · Human–AI collaboration · Intelligent automation · Developer ecosystems
-
-I'm always interested in meeting curious people, exchanging ideas, and learning from different perspectives.
+I'm interested in meeting people who enjoy learning across disciplines, building useful products, and exchanging ideas beyond geographical boundaries.

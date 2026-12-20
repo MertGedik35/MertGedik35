@@ -19,7 +19,7 @@ jobs:
               ET.parse(path)
           for path in re.findall(r'src="\./([^"]+)"', readme):
               assert Path(path).is_file(), path
-          assert readme.count("<!-- radar:start -->") == readme.count("<!-- radar:end -->") == 1
+          assert "radar:start" not in readme and "radar:end" not in readme
           assert "activity:start" not in readme
           PY
-      - run: python3 -m py_compile scripts/update_radar.py scripts/update_pulse.py
+      - run: python3 -m py_compile scripts/update_pulse.py

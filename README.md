@@ -30,6 +30,10 @@ A small automated window into technology and research, sourced from my public Da
 
 <!-- radar:end -->
 
+### Build pulse
+
+<img src="./assets/pulse.svg" width="100%" alt="Observed public push events over the past 90 days; limited event history, not a complete contribution calendar." />
+
 ### Beyond the profile
 
 Explore my [personal website](https://mertgedik35.github.io/) — a space for technology discovery, research and interactive developer tools.

@@ -1,40 +1,29 @@
-# Mert Gedik
+<div align="center">
 
-**Entrepreneur, builder, and lifelong learner.**
+<img src="./assets/identity.svg" alt="Mert Gedik — Ideas into reality" width="100%" />
 
-I'm interested in how ideas become products, how technology transforms industries, and how small teams can solve meaningful problems.
+**Think independently. Build purposefully. Stay curious.**
 
-I approach technology through engineering and entrepreneurship. I like questioning assumptions, understanding systems from first principles, and making useful knowledge more accessible.
+[Personal website](https://mertgedik35.github.io/) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/mert-gedik-240718145/)
 
-[Website](https://mertgedik35.github.io/) · [LinkedIn](https://www.linkedin.com/in/mert-gedik-240718145/) · [Open-source work](https://github.com/MertGedik35?tab=repositories)
+</div>
 
-## What I'm exploring
+---
 
-- **Artificial intelligence** — agents, intelligent automation, and human–AI collaboration.
-- **Engineering** — complex systems, architecture, and practical problem-solving.
-- **Entrepreneurship** — product discovery, innovation, and building for a global audience.
-- **Open source** — developer ecosystems, accessible knowledge, and community collaboration.
+### At the intersection of ideas and execution
 
-## Open source
+I'm an entrepreneur and builder interested in how technology can solve meaningful problems. I enjoy connecting disciplines, understanding systems from first principles, and turning ideas into useful products.
 
-I maintain two public discovery projects to help people spend less time searching for tools and more time building with them.
+| Artificial intelligence | Engineering | Entrepreneurship |
+| :--- | :--- | :--- |
+| Intelligent systems and human–AI collaboration | Systems thinking and practical problem-solving | Product discovery and global innovation |
 
-- [**Awesome Agent Skills**](https://github.com/MertGedik35/awesome-agent-skills) — discovering reusable capabilities for AI agents.
-- [**Awesome Python Ecosystem**](https://github.com/MertGedik35/awesome-python-ecosystem) — navigating the Python library ecosystem.
+### Beyond the profile
 
-Suggestions, contributions, and thoughtful discussions are welcome.
+Explore my [personal website](https://mertgedik35.github.io/) — a space for technology discovery, research and interactive developer tools.
 
-## Open source activity
+<div align="center">
 
-<!-- activity:start -->
+*Always learning. Always building.*
 
-| Public project | Stars | Forks | Latest release |
-| --- | ---: | ---: | --- |
-| [awesome-agent-skills](https://github.com/MertGedik35/awesome-agent-skills) | 15 | 6 | — |
-| [awesome-python-ecosystem](https://github.com/MertGedik35/awesome-python-ecosystem) | 2 | 3 | [v1.0.0](https://github.com/MertGedik35/awesome-python-ecosystem/releases) |
-
-<!-- activity:end -->
-
-## Let's connect
-
-I'm interested in meeting people who enjoy learning across disciplines, building useful products, and exchanging ideas beyond geographical boundaries.
+</div>

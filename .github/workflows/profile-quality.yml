@@ -1,0 +1,25 @@
+name: Profile quality
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          from xml.etree import ElementTree as ET
+          readme = Path("README.md").read_text()
+          for path in Path("assets").glob("*.svg"):
+              ET.parse(path)
+          for path in re.findall(r'src="\./([^"]+)"', readme):
+              assert Path(path).is_file(), path
+          assert readme.count("<!-- radar:start -->") == readme.count("<!-- radar:end -->") == 1
+          assert "activity:start" not in readme
+          PY
+      - run: python3 -m py_compile scripts/update_radar.py scripts/update_pulse.py

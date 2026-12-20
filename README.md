@@ -24,7 +24,11 @@ A small automated window into technology and research, sourced from my public Da
 
 <!-- radar:start -->
 
-[Explore the live discovery feed](https://mertgedik35.github.io/radar.html).
+| Explore | Discovery | Source date (UTC) |
+| :--- | :--- | :--- |
+| Research | [Self-Sparsifying Representations in Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2612.29447v1) | 2026-12-20 |
+| AI models | [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | 2026-12-20 |
+| Developer tools | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 2026-12-20 |
 
 <!-- radar:end -->
 

@@ -1,48 +1,27 @@
-<div align="center">
+# Hey, I'm Mert.
 
-<img src="./assets/banner.svg" alt="Mert Gedik — Entrepreneur, Builder, Systems Thinker" width="100%">
+I'm an entrepreneur with a curiosity for technology, engineering, and how ideas become useful products.
 
-</div>
+I explore AI agents, software systems, and open source. I'm particularly interested in making complex tools and knowledge easier to discover and use.
 
-## Beyond the code
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mert-gedik-240718145/)
 
-I'm interested in the intersection of technology, engineering, and entrepreneurship — not just how things work, but how they can work better.
+## Selected open-source projects
 
-I explore complex problems, connect ideas across disciplines, and build with a long-term perspective.
+**[awesome-agent-skills](https://github.com/MertGedik35/awesome-agent-skills)**
 
-`Artificial Intelligence` · `Systems Engineering` · `Open Source` · `Product Innovation`
+A platform-independent directory of Agent Skills for humans and AI agents.
 
-## Featured open source
+[![Stars](https://img.shields.io/github/stars/MertGedik35/awesome-agent-skills?style=flat-square)](https://github.com/MertGedik35/awesome-agent-skills/stargazers) [![Forks](https://img.shields.io/github/forks/MertGedik35/awesome-agent-skills?style=flat-square)](https://github.com/MertGedik35/awesome-agent-skills/forks)
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/MertGedik35/awesome-agent-skills">Awesome Agent Skills</a></h3>
-<p><strong>Discover capabilities. Empower agents.</strong></p>
-<p>A platform-independent discovery hub for humans and AI agents.</p>
-<a href="https://github.com/MertGedik35/awesome-agent-skills/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/MertGedik35/awesome-agent-skills?style=flat-square&amp;color=3978a5"></a>
-<a href="https://github.com/MertGedik35/awesome-agent-skills/forks"><img alt="Forks" src="https://img.shields.io/github/forks/MertGedik35/awesome-agent-skills?style=flat-square&amp;color=3978a5"></a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/MertGedik35/awesome-python-ecosystem">Awesome Python Ecosystem</a></h3>
-<p><strong>Explore the Python ecosystem.</strong></p>
-<p>A curated map of libraries for real-world development.</p>
-<a href="https://github.com/MertGedik35/awesome-python-ecosystem/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/MertGedik35/awesome-python-ecosystem?style=flat-square&amp;color=3978a5"></a>
-<a href="https://github.com/MertGedik35/awesome-python-ecosystem/forks"><img alt="Forks" src="https://img.shields.io/github/forks/MertGedik35/awesome-python-ecosystem?style=flat-square&amp;color=3978a5"></a>
-</td>
-</tr>
-</table>
+**[awesome-python-ecosystem](https://github.com/MertGedik35/awesome-python-ecosystem)**
 
-## Let's build something meaningful
+A curated guide to the Python ecosystem, from established libraries to emerging tools.
 
-Open to exchanging ideas and connecting with ambitious builders around the world.
+[![Stars](https://img.shields.io/github/stars/MertGedik35/awesome-python-ecosystem?style=flat-square)](https://github.com/MertGedik35/awesome-python-ecosystem/stargazers) [![Forks](https://img.shields.io/github/forks/MertGedik35/awesome-python-ecosystem?style=flat-square)](https://github.com/MertGedik35/awesome-python-ecosystem/forks)
 
-[Explore my open source work](https://github.com/MertGedik35?tab=repositories)
+## Currently exploring
 
----
+AI agents · Human–AI collaboration · Intelligent automation · Developer ecosystems
 
-<div align="center">
-
-**Curiosity → Knowledge → Execution → Impact**
-
-</div>
+I'm always interested in meeting curious people, exchanging ideas, and learning from different perspectives.

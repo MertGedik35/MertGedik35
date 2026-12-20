@@ -24,6 +24,14 @@ I maintain two public discovery projects to help people spend less time searchin
 
 Suggestions, contributions, and thoughtful discussions are welcome.
 
+## Open source activity
+
+<!-- activity:start -->
+
+Public project metrics will appear after the first successful refresh.
+
+<!-- activity:end -->
+
 ## Let's connect
 
 I'm interested in meeting people who enjoy learning across disciplines, building useful products, and exchanging ideas beyond geographical boundaries.

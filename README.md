@@ -1,14 +1,13 @@
 <div align="center">
 
-<img src="./assets/identity.svg" alt="Mert Gedik — Ideas into reality. AI, engineering and entrepreneurship." width="100%" />
+<img src="./assets/identity.svg" alt="Mert Gedik — Think simply. Question deeply. Build boldly." width="100%" />
 
 </div>
 
-# Mert Gedik
+I don't just want to understand how things work. I want to understand why they exist, what made them necessary, and how I would build them if they had never existed.
 
-Entrepreneur and builder exploring the intersection of artificial intelligence, engineering and entrepreneurship. I enjoy understanding how systems work and turning ideas into useful products.
+I start with simple questions, reason from first principles, and challenge assumptions before accepting existing solutions.
+
+I'm drawn to difficult, meaningful problems. For me, technology is a means to rethink systems, explore better possibilities, and create lasting value.
 
 [Personal website](https://mertgedik35.github.io/) · [LinkedIn](https://www.linkedin.com/in/mert-gedik-240718145/)
-
-<img src="./assets/pulse.svg" width="100%" alt="Observed public push events over the past 90 days; limited event history, not a complete contribution calendar." />
-

@@ -1,11 +1,10 @@
-name: Refresh profile discovery
+name: Refresh public build pulse
 on:
   schedule:
     - cron: '41 6,18 * * *'
   workflow_dispatch:
   push:
     paths:
-      - scripts/update_radar.py
       - scripts/update_pulse.py
       - .github/workflows/profile-radar.yml
 permissions:
@@ -21,12 +20,11 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           ref: main
-      - run: python3 scripts/update_radar.py
       - run: python3 scripts/update_pulse.py
       - run: |
-          git add README.md assets/pulse.svg
+          git add assets/pulse.svg
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh public discovery feed'
+          git commit -m 'Refresh public build pulse'
           git push

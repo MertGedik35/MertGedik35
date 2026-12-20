@@ -18,6 +18,16 @@ I'm an entrepreneur and builder interested in how technology can solve meaningfu
 | :--- | :--- | :--- |
 | Intelligent systems and human–AI collaboration | Systems thinking and practical problem-solving | Product discovery and global innovation |
 
+### Daily discovery
+
+A small automated window into technology and research, sourced from my public Daily Radar. Entries are discoveries, not endorsements.
+
+<!-- radar:start -->
+
+[Explore the live discovery feed](https://mertgedik35.github.io/radar.html).
+
+<!-- radar:end -->
+
 ### Beyond the profile
 
 Explore my [personal website](https://mertgedik35.github.io/) — a space for technology discovery, research and interactive developer tools.

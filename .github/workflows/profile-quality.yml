@@ -22,4 +22,5 @@ jobs:
           assert "radar:start" not in readme and "radar:end" not in readme
           assert "activity:start" not in readme
           PY
-      - run: python3 -m py_compile scripts/update_pulse.py
+          assert 'Think simply. Question deeply. Build boldly.' in readme
+          assert 'pulse.svg' not in readme

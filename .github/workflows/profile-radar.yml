@@ -6,6 +6,7 @@ on:
   push:
     paths:
       - scripts/update_radar.py
+      - scripts/update_pulse.py
       - .github/workflows/profile-radar.yml
 permissions:
   contents: write
@@ -21,10 +22,11 @@ jobs:
         with:
           ref: main
       - run: python3 scripts/update_radar.py
+      - run: python3 scripts/update_pulse.py
       - run: |
-          git diff --quiet -- README.md && exit 0
+          git add README.md assets/pulse.svg
+          git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md
           git commit -m 'Refresh public discovery feed'
           git push

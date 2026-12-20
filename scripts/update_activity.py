@@ -22,14 +22,17 @@ for name in REPOS:
         if exc.code != 404:
             raise
         latest = "—"
-    rows.append(f"| [{name}](https://github.com/MertGedik35/{name}) | {int(data['stargazers_count'])} | {int(data['forks_count'])} | {latest} |")
+    pulls = get(name + "/pulls?state=closed&sort=updated&direction=desc&per_page=30")
+    external = [p for p in pulls if p.get("merged_at") and p.get("user") and p["user"].get("type") == "User" and p["user"]["login"].lower() != "mertgedik35"]
+    recent = ", ".join("[#" + str(int(p["number"])) + "](https://github.com/MertGedik35/" + name + "/pull/" + str(int(p["number"])) + ")" for p in external[:3]) or "—"
+    rows.append(f"| [{name}](https://github.com/MertGedik35/{name}) | {int(data['stargazers_count'])} | {int(data['forks_count'])} | {latest} | {recent} |")
 
 path = Path("README.md")
 old = path.read_text(encoding="utf-8")
 start, end = "<!-- activity:start -->", "<!-- activity:end -->"
 if old.count(start) != 1 or old.count(end) != 1:
     raise RuntimeError("Missing or duplicate markers")
-block = "\n\n| Public project | Stars | Forks | Latest release |\n| --- | ---: | ---: | --- |\n" + "\n".join(rows) + "\n\n"
+block = "\n\n| Public project | Stars | Forks | Latest release | Recent community PRs |\n| --- | ---: | ---: | --- | --- |\n" + "\n".join(rows) + "\n\n"
 new = old.split(start)[0] + start + block + end + old.split(end)[1]
 if new != old:
     path.write_text(new, encoding="utf-8")

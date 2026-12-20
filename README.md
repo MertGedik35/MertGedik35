@@ -28,7 +28,10 @@ Suggestions, contributions, and thoughtful discussions are welcome.
 
 <!-- activity:start -->
 
-Public project metrics will appear after the first successful refresh.
+| Public project | Stars | Forks | Latest release |
+| --- | ---: | ---: | --- |
+| [awesome-agent-skills](https://github.com/MertGedik35/awesome-agent-skills) | 15 | 6 | — |
+| [awesome-python-ecosystem](https://github.com/MertGedik35/awesome-python-ecosystem) | 2 | 3 | [v1.0.0](https://github.com/MertGedik35/awesome-python-ecosystem/releases) |
 
 <!-- activity:end -->
 

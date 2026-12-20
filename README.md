@@ -6,7 +6,7 @@ I'm interested in how ideas become products, how technology transforms industrie
 
 I approach technology through engineering and entrepreneurship. I like questioning assumptions, understanding systems from first principles, and making useful knowledge more accessible.
 
-[LinkedIn](https://www.linkedin.com/in/mert-gedik-240718145/) · [Open-source work](https://github.com/MertGedik35?tab=repositories)
+[Website](https://mertgedik35.github.io/) · [LinkedIn](https://www.linkedin.com/in/mert-gedik-240718145/) · [Open-source work](https://github.com/MertGedik35?tab=repositories)
 
 ## What I'm exploring
 
